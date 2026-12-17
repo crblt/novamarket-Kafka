@@ -3,3 +3,4 @@
 __pycache__/
 *.pyc
 .DS_Store
+infra/s78.env
